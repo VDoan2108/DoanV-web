@@ -1,0 +1,137 @@
+.body{
+    overflow: hidden;
+}
+.khoibaoquat{
+    display: flex;
+}
+.khoiM{
+    margin-top: 5px;
+    display: flex;
+}
+.mennu {
+    width: 255px;
+    height: 930px;
+    padding-left: 10px;
+}
+.a img{
+    margin-left: 10px;
+    height: 200px;
+}
+.tinhnang{
+    width: 220px;
+    height: 70px;
+    margin-left: 10px;
+    display: flex;
+    background-color:rgba(38, 44, 94);
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 6px;
+    padding-left: 10px;
+    
+    
+}
+.tinhnang img{
+    width: 50px;
+    height: 50px;
+    padding-top: 18px;
+}
+.tinhnang h1{
+    color: aliceblue;
+
+    
+}
+.khoimotNHO{
+    margin-top: 6px;
+    border-radius: 15px;
+    background-image: url('batm.jpg');
+    height: 210px;
+    width: 1600px;
+    background-repeat: repeat;
+    margin-left: 15px;
+}
+.khoihaiNHO {
+    margin-top: 15px;
+    margin-left: 15px;
+    background-color:rgba(55, 63, 125);
+    height: 705px;
+    width: 100%;
+    border-radius: 15px;
+}
+.tonghaibe{
+    width: 840px;
+    display: flex;
+    flex-direction: column;
+}
+.boxA img{
+    padding-top: 15px;
+    padding-left: 10px;
+    width: 820px;
+    height:auto ;
+    border-radius: 20px;
+}
+.boxB{
+    border-radius: 25px;
+    background-color: rgba(38, 44, 94);
+    width: 815px;
+    height: 150px;
+    margin-left: 10px;
+}
+.sura{
+    display: flex;
+}
+.sara{
+    margin-top: 10px;
+    padding-top: 21px;
+    margin-left: 12px;
+    background-color:rgba(38, 44, 94);
+    width: 1600px;
+    height: 130px;
+    border-radius: 15px;
+}
+.ciu{
+    border-radius:20px;
+    margin-left: 15px;
+    background-color: rgba(38, 44, 94);
+    width: 765px;
+    height: 60px;
+}
+.cc{
+    display: flex;
+}
+.dao{
+    margin-top: 7px;
+    padding-top: 10px;
+    padding-left: 17px;
+}
+.dao img{
+    width: 480px;
+    border-radius: 20px;
+}
+.phong{
+    margin-left: 20px;
+    background-color: rgba(38, 44, 94);
+    width: 263px;
+    height: 420px;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+.kche{
+    padding-left: 10px;
+    width: 240px;
+}
+.sara{
+    display: flex;
+}
+.chieu{
+    color: aliceblue;
+    display: flex;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    align-items: center;
+
+}
+.chieu img{
+    width: 100px;
+    height: auto;
+}
+

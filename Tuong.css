@@ -1,0 +1,92 @@
+.body{
+    overflow: hidden;
+}
+.khoibaoquat{
+    display: flex;
+}
+.khoiM{
+    margin-top: 5px;
+    display: flex;
+}
+.mennu {
+    width: 255px;
+    height: 930px;
+    padding-left: 10px;
+}
+.a img{
+    margin-left: 20px;
+    height: 200px;
+}
+.tinhnang{
+    width: 220px;
+    height: 70px;
+    margin-left: 10px;
+    display: flex;
+    background-color:rgba(38, 44, 94);
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 6px;
+    padding-left: 10px;
+    
+    
+}
+.tinhnang img{
+    padding-left: 20px;
+    width: auto;
+    height: auto;
+}
+.tinhnang h1{
+    color: aliceblue;
+
+    
+}
+.khoiH{
+    width: 85%;
+}
+.khoimotNHO{
+    margin-top: 6px;
+    border-radius: 15px;
+    background-image: url('batm.jpg');
+    height: 350px;
+    width: 100%;
+    background-repeat: repeat;
+    margin-left: 15px;
+}
+.khoihaiNHO {
+    overflow-y: auto;
+    margin-top: 15px;
+    margin-left: 15px;
+    background-color:rgba(55, 63, 125);
+    height: 2000px;
+    width: 100%;
+    border-radius: 15px;
+}
+.tongquan{
+    display: flex;
+    gap: 19px;
+    flex-wrap: wrap;
+    padding-left: 19px;
+    padding-top: 19px;
+}
+.va{
+    background-color: rgba(38, 44, 94);
+    width: 13%;
+    height: 350px;
+}
+.vas{
+    
+    background-color: rgba(38, 44, 94);
+    width: 1600px;
+    height: 1550px;
+    margin-top: 20px;
+}
+.va img{
+    height: 80%;
+    padding-left: 11px;
+    padding-top: 11px;
+}
+.va h2{
+    text-align:center;
+    margin-top: 1px;
+    color: aliceblue;
+}
